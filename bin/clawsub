@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+subtitle - 智能字幕下载助手
+OpenClaw Skill 入口
+"""
+
+import sys
+import os
+
+# 添加 lib 目录到路径
+skill_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(skill_dir, 'lib'))
+
+from subtitle_assistant_final import FinalSubtitleAssistant
+
+
+def main():
+    """主入口"""
+    assistant = FinalSubtitleAssistant()
+    assistant.interactive_workflow()
+
+
+if __name__ == '__main__':
+    main()

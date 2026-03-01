@@ -1,0 +1,15 @@
+# ClawSub Requirements
+# Core dependencies
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+
+# Optional: For local Whisper (auto subtitle generation)
+# openai-whisper>=20230314
+
+# Optional: For advanced audio processing
+# numpy>=1.20.0
+
+# Development
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.9.0

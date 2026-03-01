@@ -1,0 +1,13 @@
+{
+  "nas_paths": {
+    "movie": "/mnt/nas/movie",
+    "tvshow": "/mnt/nas/tvshow",
+    "4k": "/mnt/nas/4k",
+    "movies_cn": "/mnt/nas/movies_cn"
+  },
+  "subtitle_cache": "~/.cache/subtitle-assistant",
+  "lang_priority": ["简体,英语", "繁体,英语", "双语", "简体中文", "繁体中文"],
+  "format_priority": ["ASS", "SSA", "SRT"],
+  "whisper_model": "base",
+  "auto_sync_threshold": 0.3
+}
